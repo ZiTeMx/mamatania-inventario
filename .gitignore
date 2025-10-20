@@ -1,0 +1,103 @@
+# ======================================
+# 🧠 GITIGNORE PARA PROYECTO JAVA MAVEN + JAVAFX (INTELLIJ)
+# ======================================
+
+# --- Compilados y temporales ---
+target/
+out/
+build/
+*.class
+*.log
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+Thumbs.db
+
+# --- Archivos de configuración del sistema ---
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# --- Configuraciones locales de IntelliJ ---
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries
+.idea/httpRequests/
+.idea/shelf/
+
+# --- Archivos de Maven ---
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# --- Archivos de sistema ---
+*.bat
+*.sh
+
+# --- Configuración de usuario ---
+*.env
+*.properties.local
+.env.local
+
+# --- Logs ---
+logs/
+*.log
+
+# --- Cache y archivos temporales ---
+*.cache
+*.orig
+
+# --- Dependencias descargadas manualmente ---
+lib/
+
+# --- Archivos de JavaFX (build temporal) ---
+*.fxml~
+*.db
+*.sqlite
+
+# --- Archivos de OS (Windows / macOS) ---
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# --- Archivos de ejecución ---
+*.exe
+*.jar
+*.war
+*.ear
+
+# --- Archivos de IntelliJ específicos ---
+.idea/modules.xml
+.idea/libraries/
+.idea/compiler.xml
+.idea/artifacts/
+
+# --- Archivos de configuración local del usuario ---
+*.prefs
+*.settings/
+*.launch
+
+# --- Archivos de test coverage o reports ---
+coverage/
+test-output/
+surefire-reports/
+
+# --- Archivos de IDE varios ---
+.vscode/
+*.code-workspace
+
+# --- Archivos temporales creados por Maven o JavaFX ---
+dependency-reduced-pom.xml
+
+# --- Archivos de configuración de JavaFX (SceneBuilder) ---
+*.fxml.bak
+
+# ======================================
+# ✅ PERMITIR ESTOS ARCHIVOS CLAVE
+# ======================================
+
+!pom.xml
+!src/
+!.gitignore
+!README.md
