@@ -14,15 +14,19 @@
     <name>JavaFX MySQL App</name>
 
     <properties>
-        <!-- Versión de Java -->
+        <!-- Java base (compatible con JDK 21–24) -->
+        <maven.compiler.release>21</maven.compiler.release>
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
 
-        <!-- JavaFX SDK -->
+        <!-- JavaFX -->
         <javafx.version>24</javafx.version>
 
         <!-- Clase principal -->
         <main.class>com.Main</main.class>
+
+        <!-- Codificación -->
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
     <dependencies>
@@ -39,14 +43,14 @@
             <version>${javafx.version}</version>
         </dependency>
 
-        <!-- MySQL Connector/J -->
+        <!-- MySQL Connector -->
         <dependency>
             <groupId>com.mysql</groupId>
             <artifactId>mysql-connector-j</artifactId>
             <version>9.4.0</version>
         </dependency>
 
-        <!-- MigLayout (descargado automáticamente desde Maven Central) -->
+        <!-- MigLayout -->
         <dependency>
             <groupId>com.miglayout</groupId>
             <artifactId>miglayout-javafx</artifactId>
@@ -66,7 +70,7 @@
                 </configuration>
             </plugin>
 
-            <!-- Plugin de ejecución de JavaFX -->
+            <!-- Ejecutor de JavaFX -->
             <plugin>
                 <groupId>org.openjfx</groupId>
                 <artifactId>javafx-maven-plugin</artifactId>
@@ -84,5 +88,13 @@
             </plugin>
         </plugins>
     </build>
+
+    <!-- Repositorio central (por si Maven no lo detecta automáticamente) -->
+    <repositories>
+        <repository>
+            <id>central</id>
+            <url>https://repo.maven.apache.org/maven2</url>
+        </repository>
+    </repositories>
 
 </project>
