@@ -14,23 +14,19 @@
     <name>JavaFX MySQL App</name>
 
     <properties>
-        <!-- Java base (compatible con JDK 21–24) -->
-        <maven.compiler.release>21</maven.compiler.release>
-        <maven.compiler.source>21</maven.compiler.source>
-        <maven.compiler.target>21</maven.compiler.target>
+        <!-- Compilador (usa tu versión de JDK instalada) -->
+        <maven.compiler.release>24</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <!-- JavaFX -->
-        <javafx.version>24</javafx.version>
+        <!-- JavaFX versión actual -->
+        <javafx.version>25</javafx.version>
 
         <!-- Clase principal -->
         <main.class>com.Main</main.class>
-
-        <!-- Codificación -->
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
     <dependencies>
-        <!-- JavaFX -->
+        <!-- JavaFX módulos principales -->
         <dependency>
             <groupId>org.openjfx</groupId>
             <artifactId>javafx-controls</artifactId>
@@ -43,11 +39,11 @@
             <version>${javafx.version}</version>
         </dependency>
 
-        <!-- MySQL Connector -->
+        <!-- MySQL Connector/J -->
         <dependency>
             <groupId>com.mysql</groupId>
             <artifactId>mysql-connector-j</artifactId>
-            <version>9.4.0</version>
+            <version>9.1.0</version> <!-- más estable -->
         </dependency>
 
         <!-- MigLayout -->
@@ -64,13 +60,13 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.11.0</version>
+                <version>3.12.1</version>
                 <configuration>
-                    <release>21</release>
+                    <release>24</release>
                 </configuration>
             </plugin>
 
-            <!-- Ejecutor de JavaFX -->
+            <!-- JavaFX Maven Plugin -->
             <plugin>
                 <groupId>org.openjfx</groupId>
                 <artifactId>javafx-maven-plugin</artifactId>
@@ -86,15 +82,8 @@
                     <mainClass>${main.class}</mainClass>
                 </configuration>
             </plugin>
+
         </plugins>
     </build>
-
-    <!-- Repositorio central (por si Maven no lo detecta automáticamente) -->
-    <repositories>
-        <repository>
-            <id>central</id>
-            <url>https://repo.maven.apache.org/maven2</url>
-        </repository>
-    </repositories>
 
 </project>
